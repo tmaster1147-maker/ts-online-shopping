@@ -225,7 +225,7 @@
     text-decoration:none;border-radius:16px;padding:15px;min-height:54px;font-size:1.03rem;box-shadow:0 12px 26px rgba(18,140,70,.35)}
   @media (min-width:760px){.sticky-wa{display:none}}
   @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.art{height:300px!important}.card h3{font-size:1.25rem}.price{font-size:1.4rem!important}</style>
+.art{height:300px!important}.card h3{font-size:1.25rem}.price{font-size:1.4rem!important}.toolbar{position:static!important}.sticky{position:static!important}</style>
 </head>
 <body>
 
@@ -313,12 +313,14 @@
       <span class="go" aria-hidden="true">Search</span>
     </label>
     <div class="chips" role="group" aria-label="Filter by category">
-      <button class="chip" type="button" data-filter="all" aria-pressed="true">All Products</button>
-      <button class="chip" type="button" data-filter="kids" aria-pressed="false">Kids &amp; Baby</button>
-      <button class="chip" type="button" data-filter="home" aria-pressed="false">Home &amp; Living</button>
-      <button class="chip" type="button" data-filter="kitchen" aria-pressed="false">Kitchen</button>
-      <button class="chip" type="button" data-filter="fashion" aria-pressed="false">Fashion</button>
-    </div>
+      <select id="catSelect" aria-label="Categories" style="padding:14px 18px;border-radius:999px;font-size:1.05rem;font-weight:700;background:#0b3d2e;color:#fff;border:2px solid #1db954">
+<option value="all">Categories: All Products</option>
+<option value="kids">Kids &amp; Baby</option>
+<option value="home">Home &amp; Living</option>
+<option value="kitchen">Kitchen</option>
+<option value="fashion">Fashion</option>
+</select>
+</div>
     <p class="count" id="count" aria-live="polite"></p>
   </div>
 
@@ -634,5 +636,15 @@
   apply();
 })();
 </script>
-</body>
+<script>
+document.getElementById('catSelect').addEventListener('change',function(e){
+ var v=e.target.value; var n=0;
+ document.querySelectorAll('article.card').forEach(function(c){
+   var show=(v==='all'||c.dataset.category===v);
+   c.style.display=show?'':'none'; if(show)n++;
+ });
+ var el=document.querySelector('.count')||Array.from(document.querySelectorAll('*')).find(x=>x.children.length===0&&/Showing/.test(x.textContent));
+ if(el) el.textContent='Showing '+n+' products';
+});
+</script></body>
 </html>
