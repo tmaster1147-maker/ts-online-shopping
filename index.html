@@ -245,7 +245,7 @@
         <a class="btn-ghost" href="#products">Browse Products</a>
       </div>
       <div class="hero-stats">
-        <div><strong>9</strong><span>Products today</span></div>
+        <div><strong id="heroProductCount">23</strong><span>Products today</span></div>
         <div><strong>Rs. 180</strong><span>Prices from</span></div>
         <div><strong>COD</strong><span>Pay at your door</span></div>
       </div>
@@ -601,6 +601,8 @@
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
   var activeFilter = 'all';
+  var heroCount = document.getElementById('heroProductCount');
+  if (heroCount) heroCount.textContent = cards.length;
 
   function apply() {
     var q = search.value.trim().toLowerCase();
