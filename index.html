@@ -4,7 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23065c40'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a7a55'/%3E%3Cstop offset='1' stop-color='%23033726'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 24v-3a10 10 0 0 1 20 0v3' fill='none' stroke='%23f6a609' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M16 24h32l-3 26a4 4 0 0 1-4 4H23a4 4 0 0 1-4-4z' fill='%23ffffff'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='17' font-weight='900' fill='%23054d36' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23054d36'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='24' font-weight='900' fill='%23ffd27a' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E" />
 <title>TS Online Shopping Sri Lanka — Cash on Delivery, Island-Wide Delivery</title>
 <meta name="description" content="Shop TS Online Shopping in Sri Lanka: kids ride-on cars, clothes racks, shoe racks, kitchen spoon sets, baby items and home essentials. Cash on Delivery with island-wide delivery. Order easily on WhatsApp: 0772152643." />
 <meta name="keywords" content="TS Online Shopping, online shopping Sri Lanka, cash on delivery Sri Lanka, kids ride on car, clothes rack, shoe rack, spoon set, baby cloth diaper, WhatsApp order" />
@@ -57,6 +58,20 @@
   h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
   a{color:inherit}
   .wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+
+
+  /* TS Logo topbar */
+  .topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .topbar-in{display:flex;align-items:center;gap:12px;padding:10px 0}
+  .ts-logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .ts-logo svg{flex:none;width:52px;height:52px;filter:drop-shadow(0 8px 16px rgba(4,55,38,.28))}
+  .ts-logo-text{line-height:1.05}
+  .ts-logo-text b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.28rem;font-weight:800;letter-spacing:-.02em}
+  .ts-logo-text b span{color:var(--brand)}
+  .ts-logo-text small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .topbar .spacer{flex:1}
+  .topbar-wa{display:inline-flex;align-items:center;gap:7px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 16px;font-size:.9rem;white-space:nowrap}
+  @media(max-width:560px){.ts-logo svg{width:44px;height:44px}.ts-logo-text b{font-size:1.05rem}.ts-logo-text small{font-size:.62rem}.topbar-wa{padding:9px 12px;font-size:.82rem}}
 
   /* Announcement */
   .announce{background:var(--accent);color:#3d2a00;text-align:center;font-weight:800;font-size:.88rem;padding:9px 14px}
@@ -318,6 +333,14 @@ footer{background:linear-gradient(160deg,var(--brand-darker),#021f15 70%)}
 </style>
 </head>
 <body>
+
+<div class="topbar"><div class="wrap topbar-in">
+  <a class="ts-logo" href="#" aria-label="TS Online Shopping home">
+    <svg viewBox="0 0 64 64" role="img" aria-label="TS Online Shopping logo"><defs><linearGradient id="tsg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a7a55"/><stop offset="1" stop-color="#033726"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#tsg)"/><path d="M22 24v-3a10 10 0 0 1 20 0v3" fill="none" stroke="#f6a609" stroke-width="4" stroke-linecap="round"/><path d="M16 24h32l-3 26a4 4 0 0 1-4 4H23a4 4 0 0 1-4-4z" fill="#fff"/><text x="32" y="45" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#054d36" text-anchor="middle">TS</text></svg>
+    <span class="ts-logo-text"><b>TS <span>Online Shopping</span></b><small>Sri Lanka &middot; COD Delivery</small></span>
+  </a><span class="spacer"></span>
+  <a class="topbar-wa" href="https://wa.me/94772152643" target="_blank" rel="noopener">WhatsApp Order</a>
+</div></div>
 
 <div class="announce"><span>Cash on Delivery</span> &middot; <span>Island-Wide Delivery</span><span class="hide-s"> &middot; Daily New Arrivals</span></div>
 
